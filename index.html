@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Quiz Leaderboard System" />
+  <title>Quiz Leaderboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="orb orb-4"></div>
+
+  <canvas id="confetti"></canvas>
+
+  <div class="container">
+    <header class="header" id="header">
+      <div class="badge">Live Quiz</div>
+      <h1>Quiz Leaderboard</h1>
+      <p>Real-time scoring with deduplication and aggregation</p>
+      <div class="reg-no">RA2311003010968</div>
+    </header>
+
+    <div class="glass-card start-section">
+      <button class="btn-start" id="startBtn">Start Polling</button>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">📡</div>
+        <div class="stat-value" id="statPolls">0</div>
+        <div class="stat-label">Polls Done</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📦</div>
+        <div class="stat-value" id="statEvents">0</div>
+        <div class="stat-label">Total Events</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🔁</div>
+        <div class="stat-value" id="statDupes">0</div>
+        <div class="stat-label">Duplicates</div>
+      </div>
+    </div>
+
+    <div class="glass-card progress-section" id="progressSection">
+      <div class="section-title">Polling Progress</div>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-text" id="progressText">Waiting to start...</div>
+      <div class="poll-log" id="pollLog"></div>
+    </div>
+
+    <div class="leaderboard-section" id="leaderboardSection">
+      <div class="glass-card">
+        <div class="section-title">Final Leaderboard</div>
+        <div class="podium" id="podium"></div>
+      </div>
+
+      <div class="glass-card">
+        <div class="section-title">Detailed Scores</div>
+        <table class="leaderboard-table">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Participant</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboardBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
